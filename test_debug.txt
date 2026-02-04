@@ -1,0 +1,6 @@
+from .endpoints import auth, users, resumes
+
+endpoints_dir/__init__.py
+endpoints/
+
+api_dir/__init__.py
