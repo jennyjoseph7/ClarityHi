@@ -1,1 +1,0 @@
-export { ApplicantReviewList } from './ApplicantReviewList';
